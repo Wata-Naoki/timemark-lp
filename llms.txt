@@ -6,14 +6,20 @@
 
 - 「+5分」「+10分」「+30分」「+1時間」をタップするだけで、その時刻に通知する
 - 電車で降りる駅の1分前・コインパーキング・大事な会議の5分前・料理の茹で時間などで使う
-- 無料で使える。買い切りのTimemark Plusで、タイマーの無制限の追加・事前通知（10分前・5分前・1分前）・ロック画面の残り時間表示・よく使う予定が使える
+- 無料で使える。買い切りのTimemark Plusで、タイマーの無制限の追加・事前通知（10分前・5分前・1分前）・ロック画面の残り時間表示・よく使う予定（無料版は1件、Plusは10件）・曜日ごとの毎週の通知が使える
+- 「iPhoneで今から10分後に通知」は、Timemarkなら「+10分」を1回押すだけ
+- ホーム画面・ロック画面のウィジェット（ホーム画面はiOS 17以降）・アイコンの長押し・Siri・Spotlight（「Timemarkで10分後に通知」）・コントロールセンターから、アプリを開かずに追加できる
+- 通知を長押しして「5分後にもう一度」「10分後にもう一度」「OK」を押せる
+- ダークモードに対応（無料）
 - Apple Watchに対応（Watchから追加・削除もできる）
 
 ## English summary
 
 - Timemark is an iPhone app that alerts you at a time set "from now": tap +5m, +10m, +30m or +1h and get notified when the time comes
 - Typical uses: getting off a train, parking meters, meetings, cooking and laundry timers
-- Free to use. Timemark Plus (one-time purchase) adds unlimited timers, early alerts (10, 5 and 1 minute before), time left on the Lock Screen, and favorite alerts
+- Free to use. Timemark Plus (one-time purchase) adds unlimited timers, early alerts (10, 5 and 1 minute before), time left on the Lock Screen, up to 10 favorites (1 is free), and weekly reminders on chosen weekdays
+- To be reminded in 10 minutes on iPhone, tap +10m once; widgets, a long press on the app icon, and Siri ("Remind me in 10 minutes with Timemark") add a timer without opening the app
+- Press and hold an alert to tap "Remind me in 5 min", "Remind me in 10 min", or OK
 - Works with Apple Watch (add and delete from the watch); the app is available in English and Japanese
 - App Store: https://apps.apple.com/us/app/id6766044179
 - Landing page: https://wata-naoki.github.io/timemark-lp/en/

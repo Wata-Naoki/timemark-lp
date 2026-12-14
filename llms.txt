@@ -33,6 +33,7 @@
 - [Parking meter timer (English)](https://wata-naoki.github.io/timemark-lp/en/scenes/parking/): how to set an alert before a parking meter expires
 - [Alert before your train stop (English)](https://wata-naoki.github.io/timemark-lp/en/scenes/train/): how to get alerted 1 minute before arrival
 - [Kitchen and laundry timers (English)](https://wata-naoki.github.io/timemark-lp/en/scenes/cooking/): how to run several named timers at once
+- [Weekly reminders on chosen weekdays (English)](https://wata-naoki.github.io/timemark-lp/en/scenes/weekly/): how to get alerted at the same time on the days you pick
 - [サポート](https://wata-naoki.github.io/timemark-lp/support.html): 問い合わせ
 - [プライバシーポリシー](https://wata-naoki.github.io/timemark-lp/privacy.html)
 - [X](https://x.com/naodev_jp): 開発者
@@ -47,3 +48,4 @@
 - [待ち合わせに遅れないタイマー](https://wata-naoki.github.io/timemark-lp/scenes/meetup/): 使い方の手順・よくある質問
 - [仮眠に使えるタイマー](https://wata-naoki.github.io/timemark-lp/scenes/nap/): 使い方の手順・よくある質問
 - [勉強・作業の休憩に使えるタイマー](https://wata-naoki.github.io/timemark-lp/scenes/study-break/): 使い方の手順・よくある質問
+- [毎週決まった曜日に通知するリマインダー](https://wata-naoki.github.io/timemark-lp/scenes/weekly/): 使い方の手順・よくある質問
